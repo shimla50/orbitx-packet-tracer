@@ -4,6 +4,10 @@ CSE421 Computer Networks (Lab) group project, BRAC University.
 
 A network for a fictional space agency, built in Cisco Packet Tracer. It connects six modules (Launch Control, Telemetry, Crew Quarters, Research Lab, Communications and Mars Base) using VLSM addressing, static routing with floating backup routes, RIPv2, DHCP, DNS, web and email services.
 
+## Topology
+
+![OrbitX network topology](OrbitX_Topology.png)
+
 ## Files
 
 | File | Description |
@@ -18,6 +22,8 @@ A network for a fictional space agency, built in Cisco Packet Tracer. It connect
 ## Base network
 
 Base network is **15.56.0.0/16**, taken from the last four digits of student ID 23301556.
+
+![VLSM tree](OrbitX_VLSM_Tree.png)
 
 ## VLSM
 
